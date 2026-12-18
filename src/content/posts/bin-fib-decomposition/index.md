@@ -3,8 +3,8 @@ title: 浅谈两种常用定值构造方法：二进制与斐波那契拆分
 published: 2026-08-16
 description: '讨论算法竞赛中定值构造的两种常用套路：二进制拆分法与斐波那契拆分法。'
 image: ''
-tags: ['OI', '数学', '笔记']
-category: 'OI'
+tags: [数学, 构造]
+category: '算法笔记'
 draft: false 
 lang: ''
 pinWeight: 2

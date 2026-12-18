@@ -3,8 +3,8 @@ title: OI 数据生成
 published: 2026-03-08
 description: '出题过程中常用的数据生成与算法整理'
 image: ''
-tags: [OI, 数据生成]
-category: 'OI'
+tags: [OI, 出题, 图论]
+category: '算法笔记'
 draft: false 
 lang: ''
 pinWeight: 2

@@ -3,8 +3,8 @@ title: 来点神秘板子
 published: 2026-08-30
 description: ''
 image: ''
-tags: ['XCPC', '板子']
-category: 'OI'
+tags: [XCPC, 数据结构, 图论]
+category: '算法模板'
 draft: false 
 lang: ''
 pinWeight: 2

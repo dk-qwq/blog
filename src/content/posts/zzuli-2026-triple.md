@@ -3,8 +3,8 @@ title: 2026 郑轻新生赛三带一题解
 published: 2026-03-17
 description: ''
 image: ''
-tags: [OI, 校赛, 题解]
-category: '校赛题解'
+tags: [校赛, 图论, 二分]
+category: '题解'
 draft: false 
 lang: ''
 pinWeight: 2

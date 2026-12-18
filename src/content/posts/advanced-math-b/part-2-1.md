@@ -3,8 +3,8 @@ title: 高数B（下）- 1
 published: 2026-09-01
 description: ''
 image: ''
-tags: [数学, 高数]
-category: '高数'
+tags: [高等数学]
+category: '课程笔记'
 draft: false 
 lang: ''
 ---

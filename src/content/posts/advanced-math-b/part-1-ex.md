@@ -3,8 +3,8 @@ title: 高数B - 常用积分表及 trick
 published: 2026-09-02
 description: ''
 image: ''
-tags: [数学, 高数]
-category: '高数'
+tags: [高等数学, 速查]
+category: '课程笔记'
 draft: false 
 lang: ''
 ---

@@ -3,8 +3,8 @@ title: 大物（上）- 2
 published: 2026-09-25
 description: '刚体的定轴转动/振动与波'
 image: ''
-tags: [物理, 大物]
-category: '大物'
+tags: [大学物理]
+category: '课程笔记'
 draft: false 
 lang: ''
 pinWeight: 2

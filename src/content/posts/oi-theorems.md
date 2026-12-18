@@ -3,8 +3,8 @@ title: OI 常用定理
 published: 2026-03-17
 description: ''
 image: ''
-tags: [OI]
-category: ''
+tags: [数学, 图论]
+category: '算法笔记'
 draft: false 
 lang: ''
 pinWeight: 2

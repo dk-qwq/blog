@@ -3,8 +3,8 @@ title: C/C++ 记忆点
 published: 2026-01-16
 description: ''
 image: ''
-tags: [C, C++, 速查, 语言特性]
-category: 'C/C++'
+tags: [C++, 速查]
+category: '编程与工具'
 draft: false 
 lang: ''
 pinWeight: 2

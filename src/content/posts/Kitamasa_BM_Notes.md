@@ -3,8 +3,8 @@ title: Kitamasa 与 BM 算法学习笔记
 published: 2026-03-21
 description: ''
 image: ''
-tags: [OI]
-category: ''
+tags: [数学, 线性递推]
+category: '算法笔记'
 draft: false 
 lang: ''
 pinWeight: 2

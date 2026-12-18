@@ -3,8 +3,8 @@ title: Git-学习笔记
 published: 2026-02-08
 description: '个人对 Git 的一些理解和常用场景的总结'
 image: ''
-tags: [Git, 笔记]
-category: 'Git'
+tags: [Git]
+category: '编程与工具'
 draft: false 
 lang: ''
 pinWeight: 2

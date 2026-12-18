@@ -1,8 +1,8 @@
 ---
 title: Draft Example
 published: 2022-07-01
-tags: [Markdown, Blogging, Demo]
-category: Examples
+tags: [分治, 数据结构]
+category: '算法模板'
 draft: true
 ---
 

@@ -3,8 +3,8 @@ title: abc440 E 题解
 published: 2026-01-16
 description: '背包的k优解'
 image: ''
-tags: [题解, OI]
-category: 'abc题解'
+tags: [AtCoder, 数据结构]
+category: '题解'
 draft: false 
 lang: ''
 ---

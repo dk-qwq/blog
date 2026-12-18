@@ -3,8 +3,8 @@ title: dkdk-上分日记
 published: 2026-06-26
 description: ''
 image: ''
-tags: []
-category: ''
+tags: [Codeforces]
+category: '竞赛随笔'
 draft: false 
 lang: ''
 pinWeight: 2

@@ -3,8 +3,8 @@ title: 2025 SDCPC 省赛题解
 published: 2026-03-12
 description: 'AGEC的题解'
 image: ''
-tags: [OI, XCPC, 题解]
-category: 'XCPC题解'
+tags: [XCPC, 贪心, 数论]
+category: '题解'
 draft: false 
 lang: ''
 pinWeight: 2

@@ -3,8 +3,8 @@ title: trick
 published: 2026-01-10
 description: '做题中需要记的一些东西'
 image: ''
-tags: [OI]
-category: 'OI'
+tags: [C++, Python, 速查]
+category: '算法笔记'
 draft: false 
 lang: 'zh_CN'
 pinWeight: 10

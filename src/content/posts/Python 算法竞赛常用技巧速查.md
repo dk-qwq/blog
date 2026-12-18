@@ -3,8 +3,8 @@ title: Python 算法竞赛常用技巧速查
 published: 2026-02-01
 description: '随机与数据生成、格式化输出、效率与精度'
 image: ''
-tags: [Python, OI]
-category: 'OI'
+tags: [Python, 速查]
+category: '编程与工具'
 draft: false 
 lang: ''
 pinWeight: 9

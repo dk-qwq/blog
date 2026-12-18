@@ -3,8 +3,8 @@ title: Git-Reference
 published: 2026-02-06
 description: 'Git 常用命令手册'
 image: ''
-tags: [Git, Reference]
-category: 'Git'
+tags: [Git, 速查]
+category: '编程与工具'
 draft: false 
 lang: ''
 pinWeight: 2
