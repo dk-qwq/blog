@@ -400,3 +400,116 @@ $$
 $$
 \boxed{S_n\approx N(n\mu,n\sigma^2)}
 $$
+
+
+
+### 4. 标准正态分布函数常用值
+
+设 $$Z\sim N(0,1)$$，记 $$\Phi(x)=P(Z\le x)$$。
+
+| $$x$$ | 0 | 1 | 1.645 | 1.96 | 2 | 2.576 | 3 |
+|---|---|---|---|---|---|---|---|
+| $$\Phi(x)$$ 近似值 | 0.5 | 0.8413 | 0.9500 | 0.9750 | 0.9772 | 0.9950 | 0.99865 |
+
+当 $$x\ge 0$$ 时，
+
+$$
+\Phi(-x)=P(Z>x)=1-\Phi(x),\qquad P(|Z|\le x)=2\Phi(x)-1
+$$
+
+> $$\Phi(1.96)\approx0.975$$，中间区间 $$[-1.96,1.96]$$ 的概率约为 $$0.95$$。
+
+---
+
+## 七、样本与统计量
+
+设 $$X_1,\ldots,X_n$$ 独立同分布，期望为 $$\mu$$，方差为 $$\sigma^2$$。统计量只由样本和已知常数决定，不含未知参数。
+
+### 1. 样本均值
+
+$$
+\overline X=\frac1n\sum_{i=1}^n X_i,\qquad
+E(\overline X)=\mu,\qquad D(\overline X)=\frac{\sigma^2}{n}
+$$
+
+### 2. 样本方差
+
+$$
+S^2=\frac{\sum_{i=1}^n(X_i-\overline X)^2}{n-1}
+=\frac{\sum_{i=1}^n X_i^2-n\overline X^2}{n-1},\qquad E(S^2)=\sigma^2
+$$
+
+### 3. 样本矩
+
+$$k$$ 阶原点矩与中心矩分别为
+
+$$
+A_k=\frac1n\sum_{i=1}^n X_i^k,\qquad B_k=\frac1n\sum_{i=1}^n(X_i-\overline X)^k
+$$
+
+$$
+A_1=\overline X,\qquad B_2=A_2-A_1^2=\frac{n-1}{n}S^2
+$$
+
+> 二阶中心矩除以 $$n$$，样本方差除以 $$n-1$$。
+
+---
+
+## 八、三大分布
+
+### 1. 卡方分布
+
+若 $$Z_1,\ldots,Z_n$$ 相互独立且均服从 $$N(0,1)$$，则
+
+$$
+Q=\sum_{i=1}^n Z_i^2\sim\chi^2(n),\qquad E(Q)=n,\qquad D(Q)=2n
+$$
+
+独立卡方变量相加，自由度相加。
+
+### 2. t 分布
+
+若 $$Z\sim N(0,1)$$ 与 $$V\sim\chi^2(n)$$ 独立，则
+
+$$
+T=\frac{Z}{\sqrt{V/n}}\sim t(n)
+$$
+
+### 3. F 分布
+
+若 $$U\sim\chi^2(m)$$ 与 $$V\sim\chi^2(n)$$ 独立，则
+
+$$
+W=\frac{U/m}{V/n}\sim F(m,n)
+$$
+
+$$
+\frac1W\sim F(n,m),\qquad T^2\sim F(1,n)
+$$
+
+---
+
+## 九、正态总体的抽样分布
+
+设样本来自 $$N(\mu,\sigma^2)$$，其中 $$\sigma>0,\ n\ge2$$。此时 $$\overline X$$ 与 $$S^2$$ 相互独立，$$S=\sqrt{S^2}$$。
+
+$$
+\overline X\sim N\left(\mu,\frac{\sigma^2}{n}\right)
+$$
+
+$$
+\frac{\sqrt n(\overline X-\mu)}{\sigma}\sim N(0,1),\qquad
+\frac{\sqrt n(\overline X-\mu)}{S}\sim t(n-1)
+$$
+
+**自由度看减去谁。**
+
+$$
+\begin{aligned}
+\frac{\sum_{i=1}^n(X_i-\mu)^2}{\sigma^2}&\sim\chi^2(n),\\
+\frac{\sum_{i=1}^n(X_i-\overline X)^2}{\sigma^2}
+=\frac{(n-1)S^2}{\sigma^2}&\sim\chi^2(n-1).
+\end{aligned}
+$$
+
+减去样本均值后，所有离差之和为零，最后一个离差由前 $$n-1$$ 个确定。
