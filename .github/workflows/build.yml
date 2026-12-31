@@ -72,6 +72,10 @@ jobs:
       - name: Check generated links
         run: pnpm test:links
 
+      - name: Check RSS in the generated site
+        if: matrix.node == 24
+        run: python3 scripts/check-rss.py
+
       - name: Install browser
         if: matrix.node == 24
         run: pnpm exec playwright install --with-deps chromium
