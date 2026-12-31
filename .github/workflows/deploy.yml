@@ -31,6 +31,9 @@ jobs:
           SITE_URL: 'https://dk-qwq.github.io'
           # PUBLIC_POKEAPI: 'https://pokeapi.co/api/v2' # 对变量值使用单引号。（可选）
 
+      - name: Check RSS before allowing Pages deployment
+        run: python3 scripts/check-rss.py
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
